@@ -1,0 +1,7 @@
+-r ghostapi/requirements.txt
+mcp>=1.25,<2
+pydantic>=2.10,<3
+httpx>=0.28,<1
+openai>=2.14,<3
+playwright>=1.50,<2
+jsonschema>=4.23,<5
